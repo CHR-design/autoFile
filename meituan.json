@@ -1,7 +1,7 @@
 [{
-shop: "油站米浆粿汁", 
-time: "10:30-12:00", 
-count: 10, 
-isEnable: true
+"shop": "油站米浆粿汁", 
+"time": "10:30-12:00", 
+"count": 10, 
+"isEnable": true
 }
 ]
