@@ -4,15 +4,13 @@
       "key": "DEMO-2025-ABCD-1234",
       "create_date": "2025-01-15",
       "expire_date": "2028-07-15",
-      "used": true,
-      "user": ""
+      "used": true
     },
     {
       "key": "TEST-2025-EFGH-5678",
       "create_date": "2025-01-15",
       "expire_date": "2028-01-15",
-      "used": false,
-      "user": ""
+      "used": false
     }
   ]
 }
